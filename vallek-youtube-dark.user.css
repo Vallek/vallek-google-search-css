@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Google Search Bloat Fix
 @namespace      github.com/openstyles/stylus
-@version        1.0.0
+@version        1.0.1
 @description    Removes crap from search page
 @author         Vallek
 ==/UserStyle== */
@@ -16,7 +16,7 @@
   #rso > div:not([class]) > div:first-of-type {
     display: none !important;
   }
-  div[role="list"] > div[role="listitem"]:first-child {
+  div[data-st-cnt] div[role="list"] > div[role="listitem"]:first-child {
     display: none !important;
   }
   div:has(>div>div[data-tma="80"]),
