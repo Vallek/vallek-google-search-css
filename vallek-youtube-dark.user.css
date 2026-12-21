@@ -1,0 +1,58 @@
+/* ==UserStyle==
+@name           Google Search Bloat Fix
+@namespace      github.com/openstyles/stylus
+@version        1.0.0
+@description    Removes crap from search page
+@author         Vallek
+==/UserStyle== */
+
+@-moz-document url-prefix("https://www.google.com/search?") {
+  #rso > div > div > div {
+    margin-bottom: 1.2em !important;
+  }
+  #rso > div:not([class]) > div:nth-of-type(2) {
+    display: none !important;
+  }
+  #rso > div:not([class]) > div:first-of-type {
+    display: none !important;
+  }
+  div[role="list"] > div[role="listitem"]:first-child {
+    display: none !important;
+  }
+  div:has(>div>div[data-tma="80"]),
+  #slim_appbar {
+    display: none !important;
+  }
+  #cnt {
+    padding: 0 !important;
+  }
+  #cnt div[data-st-cnt] {
+    margin-bottom: 10px;
+  }
+  .ZpdpPe:empty {
+    padding-bottom: 0;
+  }
+  div[jscontroller]:has(button[aria-hidden="true"]),
+  div[data-below-delight] {
+    display: none !important;
+  }
+  div:has(>div>div>g-section-with-header) {
+    display: none !important;
+  }
+  div:has(>div>div>div[data-count="12"]),
+  div:has(>div>div>div[data-count="9"]){
+    display: none !important;
+  }
+  span[data-csim] {
+    display: none !important;
+  }
+  div:empty {
+    display: none;
+  }
+  #cnt > div > span > div[jsname] {
+    display: block !important;
+  }
+  #botstuff > div > #bres {
+    display: none !important;
+  }
+}
