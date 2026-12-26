@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Google Search Bloat Fix
 @namespace      github.com/openstyles/stylus
-@version        1.0.3
+@version        1.1.0
 @description    Removes crap from search page
 @author         Vallek
 ==/UserStyle== */
@@ -40,7 +40,10 @@
     display: none !important;
   }
   div:has(>div>div>div[data-count="12"]),
-  div:has(>div>div>div[data-count="9"]){
+  div:has(>div>div>div[data-count="9"]) {
+    display: none !important;
+  }
+  div:has(>div>div>div[data-initq]) {
     display: none !important;
   }
   span[data-csim] {
